@@ -1,0 +1,90 @@
+/* lab2.css — розв'язання завдань лабораторної роботи №2 */
+
+/* 1. Виділити перший елемент <li> жирним */
+li:first-child {
+  font-weight: bold;
+}
+
+/* 2. Всі <a>, які є last-child своїх батьків — червоні */
+a:last-child {
+  color: red;
+}
+
+/* 3. Всі input, які disabled — сірий фон */
+input:disabled {
+  background-color: #ddd;
+}
+
+/* 4. Усі <p>, які є прямими дітьми <div> — напівжирний */
+div > p {
+  font-weight: 600;
+}
+
+/* 5. Всі елементи з href що починається з "https" — зелений */
+/* розташовано після правила (2), щоб https-посилання перекривали червоний колір */
+a[href^="https"] {
+  color: green;
+}
+
+/* 6. Всі input[type="text"] — рамка 1px solid синя */
+input[type="text"] {
+  border: 1px solid blue;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+/* 7. Всі <li>, які є першими або останніми дітьми — розмір шрифту 24px */
+li:first-child,
+li:last-child {
+  font-size: 24px;
+}
+
+/* 8. Всі <p>, які є нащадками <div> — розмір шрифту 16px */
+div p {
+  font-size: 16px;
+}
+
+/* 9. Всі input, які в стані :checked — світло-блакитний фон */
+input:checked {
+  background-color: lightblue;
+}
+
+/* 10. Всі <a>, які є прямими дітьми <li> — підкреслені */
+li > a {
+  text-decoration: underline;
+}
+
+/* 11. Всі парні <li> (2,4,6...) — жирні */
+li:nth-child(even) {
+  font-weight: bold;
+}
+
+/* 12. Всі input[type="text"], які НЕ disabled — сірий фон */
+input[type="text"]:not(:disabled) {
+  background-color: #eee;
+}
+
+/* 13. Всі <p>, які є першими дочірніми елементами батька — розмір 24px */
+p:first-child {
+  font-size: 24px;
+}
+
+/* 14. <li> що йде після елементу з класом .special — перечеркнути */
+.special + li {
+  text-decoration: line-through;
+}
+
+/* 15. Перша літера кожного <p> — розмір 36px */
+p::first-letter {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* 16. Додати ::after для кожного <a> з вмістом ↗ */
+a::after {
+  content: ' ↗';
+  margin-left: 3px;
+  font-size: 0.95em;
+  vertical-align: middle;
+}
